@@ -72,6 +72,11 @@
       "name": "Omega Lab",
       "details": "Interactive course on electrical power systems, from RLC circuits to grid stability: 67 lessons with live simulations, in French and English.",
       "link": "https://fkelada.github.io/Omega-Lab/"
+    },
+    {
+      "name": "Electricitate",
+      "details": "Interactive encyclopedia of electricity, from amber to the modern grid: a knowledge graph of pages, one registry of equations, worked problems with live numbers and labs, with its book edition (draft).",
+      "link": "https://fkelada.github.io/electricitate/"
     }
   ],
   "volunteering": [

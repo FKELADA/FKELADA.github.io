@@ -1,59 +1,5 @@
 [
   {
-    "id": "fidofinance",
-    "name": "FidoFinance",
-    "summary": {
-      "en": "A private budget and wealth dashboard: bank statements and payslips from several banks are parsed automatically into spending by category, savings and net worth over time. Runs on my own computer; no financial data leaves it.",
-      "fr": "Un tableau de bord privé du budget et du patrimoine : relevés bancaires et bulletins de paie de plusieurs banques analysés automatiquement en dépenses par catégorie, épargne et patrimoine dans le temps. Tourne sur mon ordinateur ; aucune donnée financière n'en sort."
-    },
-    "tags": [
-      "Python",
-      "Flask",
-      "ECharts"
-    ],
-    "category": "personal",
-    "icon": "/icons/fidofinance.png",
-    "repo": null,
-    "url": null,
-    "docs": null
-  },
-  {
-    "id": "fidoplan",
-    "name": "FidoPlan",
-    "summary": {
-      "en": "A personal planner that brings work meetings, weekly routines, work-from-home days and objectives into one calendar: Outlook, Google and iCloud feeds, routines that fill the week around meetings, and objectives that tick themselves off. Installable, works offline.",
-      "fr": "Un agenda personnel qui réunit réunions, routines hebdomadaires, jours de télétravail et objectifs dans un seul calendrier : flux Outlook, Google et iCloud, routines qui remplissent la semaine autour des réunions, objectifs qui avancent tout seuls. Installable, fonctionne hors ligne."
-    },
-    "tags": [
-      "React",
-      "TypeScript",
-      "PWA"
-    ],
-    "category": "personal",
-    "icon": "/icons/fidoplan.png",
-    "repo": null,
-    "url": null,
-    "docs": null
-  },
-  {
-    "id": "fidopray",
-    "name": "FidoPray",
-    "summary": {
-      "en": "Write prayers and meditations alongside the Scriptures and the Church Fathers: verse lookup as you type, parallel Bibles in English, French and Arabic, and exports to images and Beamer slides. Offline, nothing leaves your device.",
-      "fr": "Écrire prières et méditations avec les Écritures et les Pères de l'Église : versets suggérés pendant la frappe, Bibles en parallèle en anglais, français et arabe, export en images et en diapositives Beamer. Hors ligne, rien ne quitte l'appareil."
-    },
-    "tags": [
-      "React",
-      "TypeScript",
-      "PWA"
-    ],
-    "category": "personal",
-    "icon": "/icons/fidopray.svg",
-    "repo": null,
-    "url": null,
-    "docs": null
-  },
-  {
     "id": "omega-lab",
     "name": "Omega Lab",
     "summary": {
@@ -90,20 +36,21 @@
     "docs": "https://fkelada-g2elin-docs.static.hf.space"
   },
   {
-    "id": "khedma",
-    "name": "Khedma",
+    "id": "encyclopedia-electricitate",
+    "name": "Encyclopedia Electricitate",
     "summary": {
-      "en": "A workspace for the catechism servants of a Coptic Orthodox church: classes, attendance, birthdays and weekly follow-up calls, in French and Arabic.",
-      "fr": "L'espace de travail des servants du catéchisme d'une église copte orthodoxe : classes, présences, anniversaires et appels de suivi hebdomadaires, en français et en arabe."
+      "en": "An interactive encyclopedia of electricity, from amber to the modern grid: a knowledge graph of pages, one registry of equations, worked problems with live numbers and labs in the browser. With its book edition (draft, PDF).",
+      "fr": "Une encyclopédie interactive de l'électricité, de l'ambre au réseau moderne : un graphe de pages, un registre unique d'équations, des problèmes résolus aux valeurs modifiables et des labos dans le navigateur. Avec son édition en livre (brouillon, PDF)."
     },
     "tags": [
-      "Next.js",
-      "Supabase"
+      "React",
+      "TypeScript",
+      "Power systems"
     ],
-    "category": "community",
-    "icon": "/icons/khedma.ico",
-    "repo": null,
-    "url": null,
+    "category": "research",
+    "icon": null,
+    "repo": "https://github.com/FKELADA/electricitate",
+    "url": "https://fkelada.github.io/electricitate/",
     "docs": null
   }
 ]

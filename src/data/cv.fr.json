@@ -72,6 +72,11 @@
       "name": "Omega Lab",
       "details": "Cours interactif sur les réseaux électriques, des circuits RLC à la stabilité des réseaux : 67 leçons avec simulations en direct, en français et en anglais.",
       "link": "https://fkelada.github.io/Omega-Lab/"
+    },
+    {
+      "name": "Electricitate",
+      "details": "Encyclopédie interactive de l'électricité, de l'ambre au réseau moderne : un graphe de pages, un registre unique d'équations, des problèmes résolus aux valeurs modifiables et des labos, avec son édition en livre (brouillon).",
+      "link": "https://fkelada.github.io/electricitate/"
     }
   ],
   "volunteering": [
