@@ -2,6 +2,7 @@
 import "../styles/global.css";
 import { cvFor } from "../cv";
 import { t, href, type Lang } from "../i18n";
+import { version } from "../../package.json";
 
 interface Props {
   lang: Lang;
@@ -29,6 +30,7 @@ const nav = [
   { path: "/cv/", label: t[lang].cv },
   { path: "/blog/", label: t[lang].blog },
 ];
+const buildType = import.meta.env.PROD ? "production" : "development";
 const current = (p: string) => (p === "/" ? path === "/" : path.startsWith(p));
 ---
 
@@ -88,6 +90,7 @@ const current = (p: string) => (p === "/" ? path === "/" : path.startsWith(p));
           {cv.contact.orcid && <a href={`https://orcid.org/${cv.contact.orcid}`}>ORCID</a>}
         </span>
       </div>
+      <div class="wrap"><p class="app-version">v{version} · {buildType}</p></div>
     </footer>
     <script is:inline>
       // Theme button: auto (follow the OS) -> light -> dark.
