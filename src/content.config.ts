@@ -2,7 +2,7 @@ import { defineCollection } from "astro:content";
 import { glob } from "astro/loaders";
 import { z } from "astro/zod";
 
-// Posts live in src/content/blog/<lang>/<slug>.md. Drafts stay in Fadi-Global/blog-drafts
+// Posts live in src/content/blog/<lang>/<slug>.md. Drafts stay in Fido-Ecosystem/blog-drafts
 // (private) until /post publish copies them here.
 const blog = defineCollection({
   loader: glob({ pattern: "**/*.md", base: "./src/content/blog" }),
